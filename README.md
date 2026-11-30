@@ -1,3 +1,6 @@
+**A little About my profile**
+
+
 Hi, I’m an aspiring Data Scientist with a BCA and a strong interest in using data to solve real-world problems. I work with Python, SQL, Advanced Excel, Tableau, and Power BI, and have hands-on experience with data collection, cleaning, exploratory data analysis, statistical analysis, data visualisation, and machine learning.
 
 I use Python libraries including Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn to explore data, build models, and communicate findings. My projects include Speech Emotion Recognition, an E-Commerce Product Recommendation System, and Customer Spending Analysis.
